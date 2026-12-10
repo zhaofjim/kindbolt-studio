@@ -8,6 +8,7 @@
 | Edge Garden / 棱间花园 | [Privacy Policy](https://zhaofjim.github.io/kindbolt-studio/privacy/edge-garden/) | [隐私政策](https://zhaofjim.github.io/kindbolt-studio/privacy/edge-garden/zh.html) |
 
 | Poly Rings | [Privacy Policy](https://zhaofjim.github.io/kindbolt-studio/privacy/poly-rings/) | [隐私政策](https://zhaofjim.github.io/kindbolt-studio/privacy/poly-rings/zh.html) |
+| Snapshore: Rescue Puzzle | [Privacy Policy](https://zhaofjim.github.io/kindbolt-studio/privacy/snapshore/) | [隐私政策](https://zhaofjim.github.io/kindbolt-studio/privacy/snapshore/zh.html) |
 
 ## 文件与发布
 
